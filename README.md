@@ -6,6 +6,8 @@ A small native Mac app that shows which folders are using your disk space.
 
 DiskTree scans the whole disk when it opens and shows the result as an expandable tree, largest folders first. It is written in Swift and SwiftUI and has no dependencies.
 
+<img src="docs/disk-usage.png" width="820" alt="The Disk Usage tab: folders sorted by size, each with a size bar, percentage, size and trash button">
+
 ## Features
 
 - Shows each item's size on disk and its share of the parent folder
@@ -64,6 +66,7 @@ build/DiskTree.app/Contents/MacOS/DiskTree --print ~/Downloads
 | `Sources/DiskTree/Trash.swift` | Rules for what can be deleted |
 | `Sources/DiskTree/DiskTreeApp.swift` | App entry point and command line options |
 | `Icon/` | The icon and the script that draws it |
+| `docs/` | Screenshots for this page |
 | `build.sh` | Builds the app |
 
 `Package.swift` is there so editors understand the project. `build.sh` does not use it.
@@ -71,6 +74,8 @@ build/DiskTree.app/Contents/MacOS/DiskTree --print ~/Downloads
 ## Author
 
 Created by Wilhelm Jonker, [www.wilhelmjonker.com](https://www.wilhelmjonker.com).
+
+<img src="docs/credits.png" width="500" alt="The Credits tab: the DiskTree icon, version, author and license">
 
 ## License
 
